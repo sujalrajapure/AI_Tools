@@ -24,6 +24,10 @@ Use AI to generate unique, feasible, and impactful project ideas.
 2. **Jasper AI** or **Copy.ai**
    - Great for naming your app and writing pitch copy.
 
+3. **IdeaHunter**
+   - Helps founders find demand-backed app and micro-SaaS ideas using public signals, buyer pain, market evidence, MVP scope, and monetization paths.
+   - Website: https://ideahunter.today
+
 ---
 
 ## 🎨 Phase 2: UI/UX & Design (AI-Generated Frontend)
@@ -259,4 +263,3 @@ These platforms can do **almost everything** in one place:
 - [Tome.app](https://tome.app) – AI pitch decks
 - [Supabase](https://supabase.com) – AI-assisted DB
 - [MarsX](https://marsx.dev) – AI full-stack generator
-
