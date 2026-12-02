@@ -45,6 +45,10 @@ Create stunning, responsive designs **without Figma or coding**.
    - Text-to-interactive-website in seconds.
    - Great for landing pages or MVPs.
 
+4. **Kite** (kite.new)  
+   - Design canvas where Claude, Cursor or Codex draw editable screens over MCP while you edit alongside.
+   - Copy any frame as HTML, React or Tailwind. Free plan.
+
 ✅ Output: **Visual UI ready for frontend generation**
 
 ---
